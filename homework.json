@@ -6,14 +6,14 @@
       "status": "Прислано 1 из 5",
       "fix": "12 слов в упр. 7 (слоги)",
       "accepted": 0,
-      "total": 2
+      "total": 3
     },
     "Вика": {
-      "lesson": 2,
-      "status": "Принята",
+      "lesson": 3,
+      "status": "Не прислана",
       "fix": "Zorrilla (ll), 9 слов из диктанта",
       "accepted": 2,
-      "total": 2
+      "total": 3
     }
   }
 }
